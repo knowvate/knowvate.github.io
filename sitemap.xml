@@ -26,8 +26,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://knowvate.github.io/articles/filling-in-missing-music-tags-without-trusting-folder-names-or-musicbrainz-too-much</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/asking-my-file-catalog-in-plain-english-without-trusting-the-model-s-sql</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/back-up-but-not-working-stale-container-names-and-a-clock-13-hours-slow-after-a-restart</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://knowvate.github.io/articles/a-4g-dongle-that-changes-identity-after-two-minutes-building-a-garage-camera-pi</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -69,7 +87,7 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/a-usb-thermometer-that-resets-every-1-65-seconds-keeping-usbhid-off-a-temper-on-a-raspberry-pi</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -111,7 +129,7 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/a-backup-nobody-had-restored-adding-a-weekly-restore-test</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -159,7 +177,13 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/model-context-protocol-and-whether-this-site-actually-needs-it</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/github-oidc-to-azure-the-two-errors-the-tutorials-skip</loc>
+    <lastmod>2026-10-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -188,12 +212,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowvate.github.io/articles/github-oidc-to-azure-the-two-errors-the-tutorials-skip</loc>
-    <lastmod>2026-10-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://knowvate.github.io/articles/dev-stage-prod-with-real-isolation</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -201,7 +219,7 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/directoryscan-a-self-hosted-catalog-search-and-annotation-tool-for-my-own-drives</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -291,13 +309,13 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/authentication-and-three-roles</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/the-backend-express-knex-and-one-postgres-pod</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
