@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796881216365,
+  "timestamp": 1796906870468,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -11,12 +11,12 @@
         "ignoreVary": true
       },
       "urls": [
-        "/chunk-Bktf3Jz5.js",
-        "/chunk-CG0YSLAl.js",
-        "/chunk-DNNucQuK.js",
+        "/chunk--iHdcVFR.js",
+        "/chunk-CZd_IdHd.js",
+        "/chunk-VrhsIs5M.js",
         "/favicon.ico",
         "/index.html",
-        "/main-Y66QZ7F2.js",
+        "/main-FQRZYA7D.js",
         "/manifest.webmanifest",
         "/scripts-BMNPEKSU.js",
         "/styles-VH3PCBB2.css"
@@ -193,9 +193,9 @@
     "/assets/images/tabs-image-05.jpg": "29f0b3592982ddbb287309bcfba7b090b0870010",
     "/assets/images/white-logo.png": "7e9d3a6101d6ffcb6f8a57f9ade0dd4a49df2d01",
     "/assets/models/duck/duck-diffuse.jpg": "5ae555f58756f5c72e47e7762535e718d5854ccd",
-    "/chunk-Bktf3Jz5.js": "9e84cb847a965110a08f585f5c59ba5f6d6251ed",
-    "/chunk-CG0YSLAl.js": "2f55fac747ffe6e00bda432bfb19dac805d6119a",
-    "/chunk-DNNucQuK.js": "630bd324d3299e23accaad53555d0eb3564741a3",
+    "/chunk--iHdcVFR.js": "f25e75f745c84a069248e647401fce4add30a371",
+    "/chunk-CZd_IdHd.js": "136366cc3423758f84b1d326710934520d9644ba",
+    "/chunk-VrhsIs5M.js": "4660a849e5906ef6a7e0e72c15efca9906346dde",
     "/favicon.ico": "136d7f1a7eb5fbf2529f00b1807a80bff9cbac80",
     "/icons/icon-128x128.png": "4e5ed509ba22aeccb7e8896da0daf3b7c565464b",
     "/icons/icon-144x144.png": "206d8b03e53b918377a78f03850b0f5593af5bd8",
@@ -205,8 +205,8 @@
     "/icons/icon-512x512.png": "0526663c5f7061c6589889759c285ebe4645253e",
     "/icons/icon-72x72.png": "ea9c334bfc46644a41f4bacfdb87616213c77af7",
     "/icons/icon-96x96.png": "da7ee73e7bf92bb4abb300fdbc10bf9ad81205d2",
-    "/index.html": "82caf7c06d6eefdac5e41ee285a95d0cf86ee245",
-    "/main-Y66QZ7F2.js": "f957d3a8832af1f562180b54d0ebdcdcaee4e812",
+    "/index.html": "3b9e86ac81c9e1478950c460a9895b862c4c39e2",
+    "/main-FQRZYA7D.js": "ea498a2915711df6414d85713bab5a76afda8375",
     "/manifest.webmanifest": "b6d0f7c52fef4810a4b8c800b9e70d197eee2a76",
     "/media/fa-brands-400-LA6RBN2H.woff2": "62351debfe99cebcfcde3543b2d4e5a62c1a41a7",
     "/media/fa-regular-400-NCGHE5NP.woff2": "a7406899fde6a234140ccbb5b30ad3459fa0c968",
