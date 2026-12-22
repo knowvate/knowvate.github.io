@@ -26,6 +26,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://knowvate.github.io/articles/out-of-actions-minutes-moving-five-repos-ci-onto-my-own-pc-and-everything-github-s-runners-had-that-mine-didn-t</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/the-shmup-designer-s-levels-on-a-real-c64-a-shoot-em-up-in-6502-machine-code</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://knowvate.github.io/articles/cctv-recordings-dated-1970-setting-camera-clocks-over-onvif-when-ntp-won-t-work</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -33,7 +45,7 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/a-chat-room-for-me-and-my-claude-code-sessions-in-the-site-s-admin-panel</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -69,7 +81,7 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/nu1004-on-every-dependabot-pr-letting-ci-regenerate-the-nuget-lock-files-and-not-starting-the-checks-myself</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -105,7 +117,7 @@
   </url>
   <url>
     <loc>https://knowvate.github.io/articles/a-usb-thermometer-that-resets-every-1-65-seconds-keeping-usbhid-off-a-temper-on-a-raspberry-pi</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -200,26 +212,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowvate.github.io/articles/dev-stage-prod-with-real-isolation</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://knowvate.github.io/articles/a-multi-region-azure-stack-for-0-39</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://knowvate.github.io/articles/testing-terraform-for-free-and-two-checkov-bugs</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://knowvate.github.io/articles/quota-walls-and-sku-traps-getting-azure-functions-onto-a-vnet</loc>
     <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/dev-stage-prod-with-real-isolation</loc>
+    <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -232,6 +232,18 @@
   <url>
     <loc>https://knowvate.github.io/articles/github-oidc-to-azure-the-two-errors-the-tutorials-skip</loc>
     <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/testing-terraform-for-free-and-two-checkov-bugs</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowvate.github.io/articles/a-multi-region-azure-stack-for-0-39</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
